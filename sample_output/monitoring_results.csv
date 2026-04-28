@@ -1,0 +1,7 @@
+site_id,name,url,check_type,selector,previous_value,current_value,status,note
+P001,Online Store Product,demo_pages/product.html,product price,#featured-product-price,$29.99,$24.99,changed,Current value differs from previous value.
+P002,Online Store Availability,demo_pages/product.html,product availability,#featured-product-availability,Out of stock,In stock,changed,Current value differs from previous value.
+S001,Service Status,demo_pages/status.html,service status,.status-message,All systems operational,All systems operational,unchanged,Current value matches previous value.
+C001,Competitor Homepage,demo_pages/competitor.html,competitor headline,h1.hero-headline,Launch your booking site in minutes,Launch your booking site this afternoon,changed,Current value differs from previous value.
+E001,Spring Workshop,demo_pages/event.html,event date,.event-date,May 12 2026,May 19 2026,changed,Current value differs from previous value.
+ERR001,Missing Selector Demo,demo_pages/product.html,error demo,#missing-status,Expected text,,error,Selector not found: #missing-status

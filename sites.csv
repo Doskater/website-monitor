@@ -1,0 +1,7 @@
+site_id,name,url,selector,check_type,previous_value
+P001,Online Store Product,demo_pages/product.html,#featured-product-price,product price,$29.99
+P002,Online Store Availability,demo_pages/product.html,#featured-product-availability,product availability,Out of stock
+S001,Service Status,demo_pages/status.html,.status-message,service status,All systems operational
+C001,Competitor Homepage,demo_pages/competitor.html,h1.hero-headline,competitor headline,Launch your booking site in minutes
+E001,Spring Workshop,demo_pages/event.html,.event-date,event date,May 12 2026
+ERR001,Missing Selector Demo,demo_pages/product.html,#missing-status,error demo,Expected text

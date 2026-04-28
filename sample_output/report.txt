@@ -1,0 +1,20 @@
+ Website Monitoring Report
+=========================
+
+Total pages checked: 6
+Changed count: 4
+Unchanged count: 1
+Error count: 1
+
+Changed items:
+- Online Store Product (product price): '$29.99' -> '$24.99'
+- Online Store Availability (product availability): 'Out of stock' -> 'In stock'
+- Competitor Homepage (competitor headline): 'Launch your booking site in minutes' -> 'Launch your booking site this afternoon'
+- Spring Workshop (event date): 'May 12 2026' -> 'May 19 2026'
+
+Errors:
+- Missing Selector Demo: Selector not found: #missing-status
+
+Generated files:
+- sample_output/monitoring_results.csv
+- sample_output/report.txt
